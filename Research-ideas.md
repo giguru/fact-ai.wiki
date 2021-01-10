@@ -1,5 +1,3 @@
-Welcome to the fact-ai wiki!
-
 # Research ideas 
 
 Giguru:
