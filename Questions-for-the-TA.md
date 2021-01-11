@@ -1,0 +1,1 @@
+1. What are the plagiarism rules taking in to account the whole point of the exercise is to recreate their research.
